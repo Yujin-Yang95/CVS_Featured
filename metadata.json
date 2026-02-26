@@ -1,0 +1,5 @@
+{
+  "name": "CVS Live Featured_sample",
+  "description": "A dashboard to visualize game events on a custom weekly calendar via Asana CSV import and validate campaign data against Prod/Preview CSV datasets.",
+  "requestFramePermissions": []
+}
